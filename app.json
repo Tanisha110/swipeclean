@@ -32,6 +32,14 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
+      ],
+      [
+        "expo-media-library",
+        {
+         "photosPermission": "SwipeClean needs access to your photos so you can review and clean them.",
+          "savePhotosPermission": "SwipeClean needs access to delete photos you choose.",
+         "isAccessMediaLocationEnabled": true
+        }
       ]
     ],
     "experiments": {
